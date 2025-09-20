@@ -1,0 +1,28 @@
+# Python cache and environment
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Streamlit logs
+.streamlit/
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter and notebook files
+.ipynb_checkpoints/
+
+# Other common ignores
+*.log
+*.sqlite3
+*.db
+
+# Virtual environments
+venv/
+.env/
